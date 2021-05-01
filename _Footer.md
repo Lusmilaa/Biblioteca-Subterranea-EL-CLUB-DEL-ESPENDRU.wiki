@@ -1,1 +1,0 @@
-![Footer](file:///Users/macbookpro/Downloads/1_Aqh5SgPBQyYWwoLeGyUxCg.jpeg)
